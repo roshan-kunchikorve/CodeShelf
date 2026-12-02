@@ -95,7 +95,7 @@ On Windows use `copy .env.example .env`. `npm install` also runs `prisma generat
 
 **GitHub OAuth app.** Open <https://github.com/settings/developers>, choose **OAuth Apps**, then **New OAuth App**, and set:
 
-- Homepage URL: `http://localhost:3000`
+- Homepage URL: `https://codeshelf-eight.vercel.app/`
 - Authorization callback URL: `http://localhost:3000/api/auth/callback/github`
 
 Copy the Client ID and a new client secret into `.env`.
